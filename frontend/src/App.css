@@ -1,0 +1,140 @@
+:root {
+  --bg: #0d152a;
+  --card: #15203a;
+  --line: #2b3e67;
+  --text: #eaf2ff;
+  --muted: #9fb1d7;
+  --accent: #55d9ff;
+  --accent2: #94ff9f;
+  --error: #ff889d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at top left, #1a2d55, #0d152a 50%, #0a1122);
+}
+
+.app-shell {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 1.2rem;
+}
+
+.card {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: linear-gradient(180deg, #19274a, var(--card));
+  padding: 1rem;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+}
+
+.wallet-info {
+  display: grid;
+  justify-items: end;
+  gap: 0.5rem;
+}
+
+.navbar {
+  margin-top: 1rem;
+  display: flex;
+  gap: 1rem;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.status {
+  color: var(--muted);
+}
+
+.page {
+  margin-top: 1rem;
+}
+
+button {
+  border: 0;
+  border-radius: 10px;
+  padding: 0.55rem 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  background: linear-gradient(90deg, var(--accent), #6a9fff);
+  color: #031127;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.form {
+  max-width: 420px;
+  display: grid;
+  gap: 0.7rem;
+}
+
+label {
+  color: var(--muted);
+}
+
+input,
+select {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 0.6rem;
+  background: #101a33;
+  color: var(--text);
+}
+
+.feature-grid,
+.history-grid {
+  display: grid;
+  gap: 0.8rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.feature-card,
+.history-card,
+.prediction-box {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 0.8rem;
+  background: #121d37;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.error {
+  color: var(--error);
+}
+
+@media (max-width: 720px) {
+  .topbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .wallet-info {
+    justify-items: start;
+  }
+
+  .navbar {
+    flex-wrap: wrap;
+  }
+}
